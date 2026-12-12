@@ -2,8 +2,6 @@
 
 I study Mechatronics Engineering (Honours) and Law at the University of Sydney. I work on how robots turn sensor readings into decisions, from choosing a turn at a fork to recognising a room. My legal studies also shape my interest in how autonomous systems are tested and governed.
 
-I’m looking for **2027 internships in robotics, embedded systems or applied AI**.
-
 ## Robotics and embedded systems
 
 - **[FPGA Vision Robot](https://github.com/cowwwww/FPGA-vision-robot)** — I led the team behind a camera-guided robot that follows white tape, chooses turns at forks and stops on a colour cue. The vision logic runs on the FPGA.
